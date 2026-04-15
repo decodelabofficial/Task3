@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Interactive Web Elements | Modern UI Toolkit</title>
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Header + Dark Mode Toggle (interactive button #1) -->
+    <div class="top-bar">
+      <div>
+        <h1>✨ Interactive Web Elements</h1>
+        <div class="subhead">Dynamic UI | Real-time feedback | Smooth interactions</div>
+      </div>
+      <div class="dark-mode-toggle">
+        <span class="toggle-label">🌓 Dark mode</span>
+        <label class="switch" id="darkModeToggleLabel">
+          <input type="checkbox" id="darkModeCheckbox" aria-label="Dark mode toggle">
+          <span class="slider"></span>
+        </label>
+      </div>
+    </div>
+
+    <!-- 3 interactive modules in cards -->
+    <div class="cards-grid">
+      
+      <!-- CARD 1: COUNTER APP (increase/decrease buttons) -->
+      <div class="card">
+        <h2>
+          <span>🔢</span> Counter App
+        </h2>
+        <div class="card-desc">Increase, decrease or reset — realtime updates</div>
+        <div class="counter-display">
+          <div class="counter-number" id="counterValue">0</div>
+        </div>
+        <div class="btn-group">
+          <button class="btn btn-danger" id="decrementBtn">− Decrease</button>
+          <button class="btn btn-outline" id="resetCounterBtn">⟳ Reset</button>
+          <button class="btn btn-success" id="incrementBtn">Increase +</button>
+        </div>
+      </div>
+
+      <!-- CARD 2: TEXT CHANGER ON BUTTON CLICK -->
+      <div class="card">
+        <h2>
+          <span>📝</span> Dynamic Text
+        </h2>
+        <div class="card-desc">Click any phrase — text changes without reload</div>
+        <div class="dynamic-text-card">
+          <div id="changeableText">🌟 Click a button to change this message!</div>
+          <div class="btn-group" style="margin-top: 0.5rem;">
+            <button class="btn btn-primary" id="textOption1">✨ Inspiring</button>
+            <button class="btn btn-primary" id="textOption2">💡 Creative</button>
+            <button class="btn btn-primary" id="textOption3">🚀 Futuristic</button>
+          </div>
+          <div style="margin-top: 0.75rem;">
+            <button class="btn btn-outline" id="resetTextBtn">↺ Reset original</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD 3: Quick Greeting (bonus interactive) -->
+      <div class="card">
+        <h2>
+          <span>🎭</span> Quick Greeting
+        </h2>
+        <div class="card-desc">Personalized message — dynamic content update</div>
+        <div class="dynamic-text-card">
+          <div id="greetingMessage" style="font-weight: 500; margin-bottom: 1rem;">👋 Hello, explorer!</div>
+          <div class="btn-group">
+            <button class="btn btn-outline" id="greetMorningBtn">🌅 Morning</button>
+            <button class="btn btn-outline" id="greetEveningBtn">🌙 Evening</button>
+            <button class="btn btn-outline" id="greetRandomBtn">✨ Random cheer</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-note">
+      ⚡ Interactive elements | Dark mode persists via class toggle | No page reloads | smooth animations
+    </div>
+  </div>
+
+  <!-- External JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
